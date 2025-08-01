@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Позиционирование в CSS — Мои интересы</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Мои интересы</h1>
+      <p>Изучение позиционирования в реальном макете</p>
+    </header>
+
+    <main class="gallery">
+      <div class="card card-static">
+        <h2>Static (по умолчанию)</h2>
+        <p>
+          Эта карточка не имеет специального позиционирования и находится в
+          обычном потоке.
+        </p>
+      </div>
+
+      <div class="card card-relative">
+        <h2>Relative (относительное)</h2>
+        <p>
+          Смещена вправо на 20px и вниз на 20px, но занимает своё обычное место
+          в потоке.
+        </p>
+      </div>
+
+      <div class="card card-absolute-wrapper">
+        <h2>Absolute (абсолютное)</h2>
+        <div class="card-absolute">Элемент с absolute</div>
+        <p>
+          Абсолютно позиционированный блок "вылетает" из потока и размещается
+          относительно родителя.
+        </p>
+      </div>
+
+      <div class="card card-featured">
+        <span class="card-label">Избранное</span>
+        <h2>Фотография</h2>
+        <p>Метка с absolute внутри карточки с relative.</p>
+      </div>
+
+      <div class="card">
+        <h2>Музыка</h2>
+        <p>
+          Слушаю рок, инди и инструментальные композиции. Музыка — источник
+          вдохновения.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Книги</h2>
+        <p>Читаю научную фантастику, бизнес-книги и художественные романы.</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025. Сайт о позиционировании в CSS.</p>
+    </footer>
+
+    <a href="#" class="btn-top">↑ Наверх</a>
+  </body>
+</html>
